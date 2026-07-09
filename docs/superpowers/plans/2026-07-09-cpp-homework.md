@@ -17,6 +17,6 @@
 - [x] Batch 3: `12`-`17`
 - [x] Batch 4: `18`-`23`
 - [x] Batch 5: `24`-`29`
-- [ ] Batch 6: `30`-`33`
+- [x] Batch 6: `30`-`33`
 - [ ] Full verification and screenshot capture
 - [ ] Final commit and push
