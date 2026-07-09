@@ -15,7 +15,7 @@
 - [x] Batch 1: `00`-`05`
 - [x] Batch 2: `06`-`11`
 - [x] Batch 3: `12`-`17`
-- [ ] Batch 4: `18`-`23`
+- [x] Batch 4: `18`-`23`
 - [ ] Batch 5: `24`-`29`
 - [ ] Batch 6: `30`-`33`
 - [ ] Full verification and screenshot capture
